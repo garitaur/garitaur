@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" aria-labelledby="t">
+  <title id="t">GARITAUR</title>
+  <defs>
+    <linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="146" y1="0" x2="1052" y2="0">
+      <stop offset="0" stop-color="#6C63FF"/>
+      <stop offset="1" stop-color="#00D9FF"/>
+    </linearGradient>
+    <radialGradient id="violet"><stop stop-color="#6C63FF" stop-opacity=".28"/><stop offset="1" stop-color="#6C63FF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="cyan"><stop stop-color="#00D9FF" stop-opacity=".2"/><stop offset="1" stop-color="#00D9FF" stop-opacity="0"/></radialGradient>
+    <clipPath id="card"><rect width="1200" height="260" rx="16"/></clipPath>
+    <!-- Lettres tracées en chemins : rendu identique sans dépendre d'une police. -->
+    <g id="word" fill="none" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+      <path pathLength="1" d="M234 70h-68l-20 20v80l20 20h68v-56h-38"/>
+      <path pathLength="1" d="M274 190v-100l20-20h56l20 20v100M274 142h96"/>
+      <path pathLength="1" d="M410 190v-120h64l20 20v30l-20 20h-64m40 0l44 50"/>
+      <path pathLength="1" d="M534 70v120"/>
+      <path pathLength="1" d="M574 70h90M619 70v120"/>
+      <path pathLength="1" d="M704 190v-100l20-20h56l20 20v100M704 142h96"/>
+      <path pathLength="1" d="M840 70v100l20 20h48l20-20v-100"/>
+      <path pathLength="1" d="M968 190v-120h64l20 20v30l-20 20h-64m40 0l44 50"/>
+    </g>
+  </defs>
+  <style>
+    .draw { animation: draw 1.6s cubic-bezier(.65,0,.35,1) backwards }
+    .shine { stroke-dasharray: .1 1.1; stroke-dashoffset: .1; opacity: 0; animation: shine 7s 2s linear infinite }
+    .glow { animation: drift 12s ease-in-out infinite alternate }
+    .glow.back { animation-direction: alternate-reverse }
+    @keyframes draw { from { stroke-dasharray: 1; stroke-dashoffset: 1; opacity: 0 } 10% { opacity: 1 } to { stroke-dasharray: 1; stroke-dashoffset: 0 } }
+    @keyframes shine { 0% { stroke-dashoffset: .1; opacity: 0 } 3% { opacity: .7 } 27% { opacity: .7 } 30%, 100% { stroke-dashoffset: -1; opacity: 0 } }
+    @keyframes drift { from { transform: translateX(-60px) } to { transform: translateX(60px) } }
+    @media (prefers-reduced-motion: reduce) { .draw, .shine, .glow { animation: none } }
+  </style>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="260" fill="#0D1117"/>
+    <ellipse class="glow" cx="300" cy="130" rx="420" ry="190" fill="url(#violet)"/>
+    <ellipse class="glow back" cx="920" cy="130" rx="420" ry="190" fill="url(#cyan)"/>
+  </g>
+  <use class="draw" href="#word" stroke="url(#ink)"/>
+  <use class="shine" href="#word" stroke="#FFFFFF"/>
+</svg>
