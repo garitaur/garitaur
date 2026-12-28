@@ -2,7 +2,7 @@
 
 <!-- Header animé -->
 <a href="https://github.com/garitaur">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=6C63FF&center=true&vCenter=true&width=650&lines=Salut+%F0%9F%91%8B%2C+moi+c'est+Victor+(garitaur);%C3%89tudiant+%C3%A0+Rives+de+Seine+%E2%80%A2+UP+Cit%C3%A9;Bienvenue+sur+mon+GitHub+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=6C63FF&center=true&vCenter=true&width=650&lines=GARITAUR;%C3%89tudiant+%C3%A0+Rives+de+Seine+%E2%80%A2+UP+Cit%C3%A9;Bienvenue+sur+mon+GitHub+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <p>
